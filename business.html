@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="icon" href="src/favicon.ico" type="image/x-icon" />
+        <title>Бізнес — Тисяча дверей</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body class="scrollable-page">
+        <video class="bg-video" autoplay muted loop playsinline>
+            <source src="src/background.mp4" type="video/mp4" />
+            Ваш браузер не підтримує відео.
+        </video>
+
+        <header class="door-header">
+            <h1>Бізнес</h1>
+            <p>
+                Відчуй драйв створення власної справи – тут ти сам визначаєш
+                правила, масштаби та темп розвитку. Кожна ідея, відтворенна в
+                дії, може стати каталізатором змін у твоєму житті: незалежність,
+                гнучкий графік та реальний фінансовий результат. Незалежно від
+                досвіду, цей шлях вимагає віри в себе, готовності вчитися і
+                сміливості приймати рішення. Приготуйся будувати, ризикувати і
+                перемагати – світ бізнесу чекає саме тебе!
+            </p>
+        </header>
+
+        <section class="stats">
+            <h2>Статистика</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Показник</th>
+                        <th>Значення</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Середній дохід стартапу (Україна)</td>
+                        <td>≈ 500 000 ₴/рік</td>
+                    </tr>
+                    <tr>
+                        <td>Успішність бізнес‑ідеї</td>
+                        <td>20 %</td>
+                    </tr>
+                    <tr>
+                        <td>Середній час виходу в прибуток</td>
+                        <td>2–3 роки</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Кількість малих та середніх підприємств в Україні
+                        </td>
+                        <td>≈ 1 500 000</td>
+                    </tr>
+                    <tr>
+                        <td>Частка МСП у ВВП України</td>
+                        <td>≈ 60 %</td>
+                    </tr>
+                    <tr>
+                        <td>Кількість підприємців-початківців за рік</td>
+                        <td>≈ 200 000</td>
+                    </tr>
+                    <tr>
+                        <td>Ріст інвестицій у стартапи</td>
+                        <td>+ 15 % за рік</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="images">
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img
+                        src="src/b1.jpg"
+                        alt="Особа тримає плакат із написом «Innovation» та схематичними діаграмами й графіками"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+                <div class="gallery-item">
+                    <img
+                        src="src/b2.jpg"
+                        alt="Команда на робочій зустрічі за столом із ноутбуками та документами"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+                <div class="gallery-item">
+                    <img
+                        src="src/b3.jpg"
+                        alt="Руки набирають текст на клавіатурі ноутбука в офісному середовищі"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+                <div class="gallery-item">
+                    <img
+                        src="src/b4.jpg"
+                        alt="Крупний план екрану ноутбука з відображеними графіками та круговою діаграмою"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+            </div>
+        </section>
+
+        <section class="conclusion">
+            <h2>Висновок</h2>
+            <p>
+                Бізнес — це більше, ніж заробіток: це можливість втілити власні
+                цінності, навчитися долати виклики і залишати слід у світі.
+                Почни з одного кроку: обери ідею, обгрунтуй її планом і крок за
+                кроком втілюй. Твоя сміливість сьогодні стане твоїм успіхом
+                завтра — вперед до власної справи!
+            </p>
+        </section>
+
+        <div class="buttons-wrapper">
+            <a href="choices.html" class="back-button">← Повернутися назад</a>
+            <button
+                id="open-survey"
+                class="back-button"
+                title="Заповни анкету в цій категорії, щоб показати, що Бізнес тобі ближче"
+            >
+                Заповнити анкету
+            </button>
+            <p class="survey-hint">
+                *Заповни анкету в цій категорії, щоб показати, що Бізнес тобі
+                ближче
+            </p>
+        </div>
+
+        <div id="survey-modal" class="modal-overlay">
+            <div class="modal-content">
+                <span id="close-survey" class="close-btn">&times;</span>
+                <h2>Анкета</h2>
+                <form action="submit.php" method="POST" id="survey-form">
+                    <input type="hidden" name="category" value="Бізнес" />
+
+                    <label>
+                        Ім’я:<br />
+                        <input
+                            type="text"
+                            name="name"
+                            required
+                            minlength="2"
+                            placeholder="Мінімум 2 символи"
+                        />
+                    </label>
+
+                    <label>
+                        Вік:<br />
+                        <input
+                            type="number"
+                            name="age"
+                            required
+                            min="1"
+                            max="99"
+                            placeholder="1–99"
+                        />
+                    </label>
+
+                    <label>
+                        E‑mail:<br />
+                        <input
+                            type="email"
+                            name="email"
+                            required
+                            placeholder="example@domain.com"
+                        />
+                    </label>
+
+                    <button type="submit">Надіслати</button>
+                </form>
+            </div>
+        </div>
+
+        <script src="scripts.js"></script>
+    </body>
+</html>

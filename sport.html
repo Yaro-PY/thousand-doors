@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="icon" href="src/favicon.ico" type="image/x-icon" />
+        <title>Спорт — Тисяча дверей</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body class="scrollable-page">
+        <video class="bg-video" autoplay muted loop playsinline>
+            <source src="src/background.mp4" type="video/mp4" />
+            Ваш браузер не підтримує відео.
+        </video>
+
+        <header class="door-header">
+            <h1>Спорт</h1>
+            <p>
+                Уяви життя, присвячене руху, змаганням та постійному
+                самовдосконаленню. Бути професійним спортсменом — це не просто
+                кар’єра, це покликання, що формує характер, розкриває внутрішню
+                силу й дає можливість надихати мільйони. Виїжджати на турніри в
+                різні країни, отримувати визнання й матеріальну винагороду,
+                залишити слід в історії спорту — це вибір тих, хто вірить у
+                власний потенціал і готовий віддавати серце кожному тренуванню.
+            </p>
+        </header>
+
+        <section class="stats">
+            <h2>Статистика</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Показник</th>
+                        <th>Значення</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Професійних спортсменів в Україні</td>
+                        <td>≈ 3 000</td>
+                    </tr>
+                    <tr>
+                        <td>Середній дохід профі (топ‑ліга)</td>
+                        <td>≈ 150 000 ₴/міс</td>
+                    </tr>
+                    <tr>
+                        <td>Тривалість кар’єри в середньому</td>
+                        <td>8 років</td>
+                    </tr>
+                    <tr>
+                        <td>Кількість національних чемпіонатів щороку</td>
+                        <td>≈ 120</td>
+                    </tr>
+                    <tr>
+                        <td>Доступ до міжнародних турнірів</td>
+                        <td>від 10 % до 30 %</td>
+                    </tr>
+                    <tr>
+                        <td>Можливість контрактів із брендами</td>
+                        <td>65 %</td>
+                    </tr>
+                    <tr>
+                        <td>Професійна підтримка (тренер, медики)</td>
+                        <td>100 %</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="images">
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img
+                        src="src/s1.jpg"
+                        alt="Гоночний мотоцикліст входить у крутий поворот на трасі"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+                <div class="gallery-item">
+                    <img
+                        src="src/s2.jpg"
+                        alt="Сноубордист виконує трюк у повітрі над засніженим схилом"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+                <div class="gallery-item">
+                    <img
+                        src="src/s3.jpg"
+                        alt="Плавець пірнає під воду в басейні, рухаючись до фінішу"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+                <div class="gallery-item">
+                    <img
+                        src="src/s4.jpg"
+                        alt="Діти грають у футбол на зеленому полі під відкритим небом"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+            </div>
+        </section>
+
+        <section class="conclusion">
+            <h2>Висновок</h2>
+            <p>
+                Стань професійним спортсменом, щоб перетворити свою пристрасть у
+                стиль життя і кар’єру, що приносить гордість і незалежність. Від
+                ранкових тренувань до підйому на п’єдестал переможців — твій
+                шлях буде сповнений викликів, але кожна подолана вершина
+                відкриватиме нові горизонти. Прийми цей виклик, доведи собі, на
+                що ти здатен, і нехай кожне твоє досягнення надихає інших вірити
+                в себе!
+            </p>
+        </section>
+
+        <div class="buttons-wrapper">
+            <a href="choices.html" class="back-button">← Повернутися назад</a>
+            <button
+                id="open-survey"
+                class="back-button"
+                title="Заповни анкету в цій категорії, щоб показати, що Спорт тобі ближче"
+            >
+                Заповнити анкету
+            </button>
+            <p class="survey-hint">
+                *Заповни анкету в цій категорії, щоб показати, що Спорт тобі
+                ближче
+            </p>
+        </div>
+
+        <div id="survey-modal" class="modal-overlay">
+            <div class="modal-content">
+                <span id="close-survey" class="close-btn">&times;</span>
+                <h2>Анкета</h2>
+                <form action="submit.php" method="POST" id="survey-form">
+                    <input type="hidden" name="category" value="Спорт" />
+
+                    <label>
+                        Ім’я:<br />
+                        <input
+                            type="text"
+                            name="name"
+                            required
+                            minlength="2"
+                            placeholder="Мінімум 2 символи"
+                        />
+                    </label>
+
+                    <label>
+                        Вік:<br />
+                        <input
+                            type="number"
+                            name="age"
+                            required
+                            min="1"
+                            max="99"
+                            placeholder="1–99"
+                        />
+                    </label>
+
+                    <label>
+                        E‑mail:<br />
+                        <input
+                            type="email"
+                            name="email"
+                            required
+                            placeholder="example@domain.com"
+                        />
+                    </label>
+
+                    <button type="submit">Надіслати</button>
+                </form>
+            </div>
+        </div>
+
+        <script src="scripts.js"></script>
+    </body>
+</html>

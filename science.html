@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="icon" href="src/favicon.ico" type="image/x-icon" />
+        <title>Наука — Тисяча дверей</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body class="scrollable-page">
+        <video class="bg-video" autoplay muted loop playsinline>
+            <source src="src/background.mp4" type="video/mp4" />
+            Ваш браузер не підтримує відео.
+        </video>
+
+        <header class="door-header">
+            <h1>Наука</h1>
+            <p>
+                Присвяти життя науці й стань архітектором майбутнього: відкривай
+                закономірності Всесвіту, розвивай технології, що рятують життя,
+                і формуй знання, які змінюють світ. Бути вченим — це складний,
+                але неймовірно захопливий шлях досліджень, де кожен експеримент
+                наближає нас до розкриття таємниць природи й людської думки.
+            </p>
+        </header>
+
+        <section class="stats">
+            <h2>Статистика</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Показник</th>
+                        <th>Значення</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Щорічних наукових публікацій (Україна)</td>
+                        <td>≈ 15 000</td>
+                    </tr>
+                    <tr>
+                        <td>Грантове фінансування</td>
+                        <td>≈ € 120 млн</td>
+                    </tr>
+                    <tr>
+                        <td>Кількість зареєстрованих патентів</td>
+                        <td>≈ 2 500</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Студентів у STEM‑програмах (Science, Technology,
+                            Engineering, Mathematics)
+                        </td>
+                        <td>≈ 200 000</td>
+                    </tr>
+                    <tr>
+                        <td>Внесок науки у ВВП</td>
+                        <td>≈ 1.5 %</td>
+                    </tr>
+                    <tr>
+                        <td>Середній дохід молодого науковця</td>
+                        <td>≈ 20 000 ₴/міс</td>
+                    </tr>
+                    <tr>
+                        <td>Міжнародних конференцій щороку</td>
+                        <td>≈ 300</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="images">
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img
+                        src="src/n1.jpg"
+                        alt="Дерев’яні плитки з хімічними символами елементів періодичної таблиці"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+                <div class="gallery-item">
+                    <img
+                        src="src/n2.jpg"
+                        alt="Промислове виробництво циліндричних модулів на заводській лінії"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+                <div class="gallery-item">
+                    <img
+                        src="src/n3.jpg"
+                        alt="Лаборантка досліджує зразок під мікроскопом у лабораторії"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+                <div class="gallery-item">
+                    <img
+                        src="src/n4.jpg"
+                        alt="Рука в рукавичці вставляє пробірку в автоматичний аналізатор"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+            </div>
+        </section>
+
+        <section class="conclusion">
+            <h2>Висновок</h2>
+            <p>
+                Наука — це безмежний простір для допитливих умів і тих, хто
+                прагне залишити слід в історії. Здобувай знання, розвивай
+                інновації, працюй у команді професіоналів і отримуй визнання за
+                свій внесок у прогрес людства. Почни сьогодні — і твої відкриття
+                формуватимуть завтрашній світ!
+            </p>
+        </section>
+
+        <div class="buttons-wrapper">
+            <a href="choices.html" class="back-button">← Повернутися назад</a>
+            <button
+                id="open-survey"
+                class="back-button"
+                title="Заповни анкету в цій категорії, щоб показати, що Наука тобі ближче"
+            >
+                Заповнити анкету
+            </button>
+            <p class="survey-hint">
+                *Заповни анкету в цій категорії, щоб показати, що Наука тобі
+                ближче
+            </p>
+        </div>
+
+        <div id="survey-modal" class="modal-overlay">
+            <div class="modal-content">
+                <span id="close-survey" class="close-btn">&times;</span>
+                <h2>Анкета</h2>
+                <form action="submit.php" method="POST" id="survey-form">
+                    <input type="hidden" name="category" value="Наука" />
+
+                    <label>
+                        Ім’я:<br />
+                        <input
+                            type="text"
+                            name="name"
+                            required
+                            minlength="2"
+                            placeholder="Мінімум 2 символи"
+                        />
+                    </label>
+
+                    <label>
+                        Вік:<br />
+                        <input
+                            type="number"
+                            name="age"
+                            required
+                            min="1"
+                            max="99"
+                            placeholder="1–99"
+                        />
+                    </label>
+
+                    <label>
+                        E‑mail:<br />
+                        <input
+                            type="email"
+                            name="email"
+                            required
+                            placeholder="example@domain.com"
+                        />
+                    </label>
+
+                    <button type="submit">Надіслати</button>
+                </form>
+            </div>
+        </div>
+
+        <script src="scripts.js"></script>
+    </body>
+</html>

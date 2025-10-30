@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="icon" href="src/favicon.ico" type="image/x-icon" />
+        <title>Кар’єра — Тисяча дверей</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body class="scrollable-page">
+        <video class="bg-video" autoplay muted loop playsinline>
+            <source src="src/background.mp4" type="video/mp4" />
+            Ваш браузер не підтримує відео.
+        </video>
+
+        <header class="door-header">
+            <h1>Кар’єра</h1>
+            <p>
+                Крокуй дорогою професійного зростання з упевненістю: кожен новий
+                виклик — це можливість стати кращим, прокачати навички й
+                відкрити для себе нові горизонти. Незалежно від того, тільки
+                починаєш чи вже маєш досвід, кар’єрний шлях будується з
+                маленьких перемог і великих ідей. Вирішуй діяти сьогодні —
+                завтра тебе чекає посада мрії та відчуття власної вартості.
+            </p>
+        </header>
+
+        <section class="stats">
+            <h2>Статистика</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Показник</th>
+                        <th>Значення</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Середня зарплата (IT‑сектор)</td>
+                        <td>≈ 45 000 ₴/міс</td>
+                    </tr>
+                    <tr>
+                        <td>Кількість підвищень за 5 років</td>
+                        <td>1–2</td>
+                    </tr>
+                    <tr>
+                        <td>Рівень задоволеності роботою</td>
+                        <td>68 %</td>
+                    </tr>
+                    <tr>
+                        <td>Середній час роботи в одній компанії</td>
+                        <td>3 роки</td>
+                    </tr>
+                    <tr>
+                        <td>Кількість кар’єрних змін за життя</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>Частка фахівців, що працюють віддалено</td>
+                        <td>30 %</td>
+                    </tr>
+                    <tr>
+                        <td>Кількість відкритих вакансій щомісяця</td>
+                        <td>≈ 50 000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="images">
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img
+                        src="src/c1.jpg"
+                        alt="Схематична діаграма кроків до успіху: Learning → Training → Instruction → Practice → Success"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+                <div class="gallery-item">
+                    <img
+                        src="src/c2.jpg"
+                        alt="Упевнена бізнес-леді на фоні команди, яка тримає плакат із написом «Team»"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+                <div class="gallery-item">
+                    <img
+                        src="src/c3.jpg"
+                        alt="Жінка з ноутбуком на тлі стрілок, що символізують різні напрямки розвитку"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+                <div class="gallery-item">
+                    <img
+                        src="src/c4.jpg"
+                        alt="Інженерка в захисному шоломі записує дані в блокнот на будівельному об’єкті"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+            </div>
+        </section>
+
+        <section class="conclusion">
+            <h2>Висновок</h2>
+            <p>
+                Інвестуй у себе та свої навички — це найнадійніша ставка на
+                майбутнє. Шукай нові виклики, підвищуй кваліфікацію, розширюй
+                мережу контактів. Будь наполегливим і відкритим до змін — і твоя
+                кар’єра відреагує стрімким злетом. Почни зараз — і кожен
+                наступний крок наблизить тебе до омріяної посади!
+            </p>
+        </section>
+
+        <div class="buttons-wrapper">
+            <a href="choices.html" class="back-button">← Повернутися назад</a>
+            <button
+                id="open-survey"
+                class="back-button"
+                title="Заповни анкету в цій категорії, щоб показати, що Кар’єра тобі ближче"
+            >
+                Заповнити анкету
+            </button>
+            <p class="survey-hint">
+                *Заповни анкету в цій категорії, щоб показати, що Кар’єра тобі
+                ближче
+            </p>
+        </div>
+
+        <div id="survey-modal" class="modal-overlay">
+            <div class="modal-content">
+                <span id="close-survey" class="close-btn">&times;</span>
+                <h2>Анкета</h2>
+                <form action="submit.php" method="POST" id="survey-form">
+                    <input type="hidden" name="category" value="Кар’єра" />
+
+                    <label>
+                        Ім’я:<br />
+                        <input
+                            type="text"
+                            name="name"
+                            required
+                            minlength="2"
+                            placeholder="Мінімум 2 символи"
+                        />
+                    </label>
+
+                    <label>
+                        Вік:<br />
+                        <input
+                            type="number"
+                            name="age"
+                            required
+                            min="1"
+                            max="99"
+                            placeholder="1–99"
+                        />
+                    </label>
+
+                    <label>
+                        E‑mail:<br />
+                        <input
+                            type="email"
+                            name="email"
+                            required
+                            placeholder="example@domain.com"
+                        />
+                    </label>
+
+                    <button type="submit">Надіслати</button>
+                </form>
+            </div>
+        </div>
+
+        <script src="scripts.js"></script>
+    </body>
+</html>

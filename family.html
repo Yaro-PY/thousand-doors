@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="icon" href="src/favicon.ico" type="image/x-icon" />
+        <title>Сім'я — Тисяча дверей</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body class="scrollable-page">
+        <video class="bg-video" autoplay muted loop playsinline>
+            <source src="src/background.mp4" type="video/mp4" />
+            Ваш браузер не підтримує відео.
+        </video>
+
+        <header class="door-header">
+            <h1>Сім'я</h1>
+            <p>
+                Сім’я — це найцінніший скарб, який формує твоє майбутнє.
+                Пліч‑о‑пліч з рідними ти знаходиш підтримку, любов і натхнення,
+                а виховання дітей дарує справжнє щастя та сенс. Віддаючи себе
+                родині, ти будуєш міцний фундамент для поколінь і створюєш
+                безцінні спогади, що гріють серце все життя.
+            </p>
+        </header>
+
+        <section class="stats">
+            <h2>Статистика</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Показник</th>
+                        <th>Значення</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Середній розмір домогосподарства</td>
+                        <td>2,7 особи</td>
+                    </tr>
+                    <tr>
+                        <td>Рівень народжуваності</td>
+                        <td>8 на 1 000 осіб</td>
+                    </tr>
+                    <tr>
+                        <td>Рівень шлюбності</td>
+                        <td>6 на 1 000 осіб</td>
+                    </tr>
+                    <tr>
+                        <td>Рівень розлучуваності</td>
+                        <td>3 на 1 000 осіб</td>
+                    </tr>
+                    <tr>
+                        <td>Середня кількість дітей на одну жінку</td>
+                        <td>1,2</td>
+                    </tr>
+                    <tr>
+                        <td>Задоволеність життям серед батьків</td>
+                        <td>85 %</td>
+                    </tr>
+                    <tr>
+                        <td>Час, проведений з дітьми на тиждень</td>
+                        <td>≈ 15 годин</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="images">
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img
+                        src="src/f1.jpg"
+                        alt="Сім’я з двома дітьми гуляє в парку в сонячний день"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+                <div class="gallery-item">
+                    <img
+                        src="src/f2.jpg"
+                        alt="Родина з собакою позує на пляжі під час заходу сонця"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+                <div class="gallery-item">
+                    <img
+                        src="src/f3.jpg"
+                        alt="Діти та дорослі стрибають і веселяться біля білосніжної арки"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+                <div class="gallery-item">
+                    <img
+                        src="src/f4.jpg"
+                        alt="Батьки лежать поруч з немовлям на ліжку, посміхаючись"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+            </div>
+        </section>
+
+        <section class="conclusion">
+            <h2>Висновок</h2>
+            <p>
+                Присвятивши життя сім’ї, ти створюєш справжнє джерело любові й
+                гармонії. Взаємна підтримка, спільні радощі та виклики роблять
+                вас сильнішими. Вирощуючи і піклуючись про дітей, ти залишаєш
+                найцінніший спадок — тепло, щастя і віру в майбутнє, яка житиме
+                в їхніх серцях.
+            </p>
+        </section>
+
+        <div class="buttons-wrapper">
+            <a href="choices.html" class="back-button">← Повернутися назад</a>
+            <button
+                id="open-survey"
+                class="back-button"
+                title="Заповни анкету в цій категорії, щоб показати, що Сім'я тобі ближче"
+            >
+                Заповнити анкету
+            </button>
+            <p class="survey-hint">
+                *Заповни анкету в цій категорії, щоб показати, що Сім'я тобі
+                ближче
+            </p>
+        </div>
+
+        <div id="survey-modal" class="modal-overlay">
+            <div class="modal-content">
+                <span id="close-survey" class="close-btn">&times;</span>
+                <h2>Анкета</h2>
+                <form action="submit.php" method="POST" id="survey-form">
+                    <input type="hidden" name="category" value="Сім'я" />
+
+                    <label>
+                        Ім’я:<br />
+                        <input
+                            type="text"
+                            name="name"
+                            required
+                            minlength="2"
+                            placeholder="Мінімум 2 символи"
+                        />
+                    </label>
+
+                    <label>
+                        Вік:<br />
+                        <input
+                            type="number"
+                            name="age"
+                            required
+                            min="1"
+                            max="99"
+                            placeholder="1–99"
+                        />
+                    </label>
+
+                    <label>
+                        E‑mail:<br />
+                        <input
+                            type="email"
+                            name="email"
+                            required
+                            placeholder="example@domain.com"
+                        />
+                    </label>
+
+                    <button type="submit">Надіслати</button>
+                </form>
+            </div>
+        </div>
+
+        <script src="scripts.js"></script>
+    </body>
+</html>

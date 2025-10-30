@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="icon" href="src/favicon.ico" type="image/x-icon" />
+        <title>Творчість — Тисяча дверей</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body class="scrollable-page">
+        <video class="bg-video" autoplay muted loop playsinline>
+            <source src="src/background.mp4" type="video/mp4" />
+            Ваш браузер не підтримує відео.
+        </video>
+
+        <header class="door-header">
+            <h1>Творчість</h1>
+            <p>
+                Обери творчість як ключ до нових світів: щодня ти можеш
+                втілювати ідеї в мистецтво, наповнювати світ сенсом та красою, а
+                власні проєкти перетворювати в унікальну історію успіху.
+                Присвятити життя творчості — значить знайти безмежне джерело
+                натхнення, свободу самовираження та можливість залишити яскравий
+                слід у серцях інших.
+            </p>
+        </header>
+
+        <section class="stats">
+            <h2>Статистика</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Показник</th>
+                        <th>Значення</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Задоволеність життям серед творчих людей</td>
+                        <td>75 %</td>
+                    </tr>
+                    <tr>
+                        <td>Кількість творчих професій</td>
+                        <td>120 000 осіб</td>
+                    </tr>
+                    <tr>
+                        <td>Середній дохід митця</td>
+                        <td>≈ 25 000 ₴/міс</td>
+                    </tr>
+                    <tr>
+                        <td>Участь у виставках та фестивалях</td>
+                        <td>30 %</td>
+                    </tr>
+                    <tr>
+                        <td>Кількість креативних проєктів на місяць</td>
+                        <td>2–3</td>
+                    </tr>
+                    <tr>
+                        <td>Зростання продажів авторських робіт</td>
+                        <td>+ 12 %/рік</td>
+                    </tr>
+                    <tr>
+                        <td>Наявність грантів та стипендій</td>
+                        <td>від 20 000 ₴</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="images">
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img
+                        src="src/t1.jpg"
+                        alt="Руки гончаря формують глиняний горщик на гончарному кругу"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+                <div class="gallery-item">
+                    <img
+                        src="src/t2.jpg"
+                        alt="Скульптор різьбить великий кам’яний бюст у майстерні"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+                <div class="gallery-item">
+                    <img
+                        src="src/t3.jpg"
+                        alt="Стенди з яскравими графічними принтами та постерами на арт-ринку"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+                <div class="gallery-item">
+                    <img
+                        src="src/t4.jpg"
+                        alt="Молода художниця розписує керамічні чашки у творчій майстерні"
+                        onerror="this.style.display='none'"
+                    />
+                </div>
+            </div>
+        </section>
+
+        <section class="conclusion">
+            <h2>Висновок</h2>
+            <p>
+                Зв’язавши життя з творчістю, ти обереш шлях нескінченного
+                розвитку та самовираження. Кожна твоя робота— це твій голос у
+                світі, твоя впевненість і твоя спадщина. Не бійся почати:
+                створюй, експериментуй, надихай і залишай свій неповторний слід
+                у серцях інших!
+            </p>
+        </section>
+
+        <div class="buttons-wrapper">
+            <a href="choices.html" class="back-button">← Повернутися назад</a>
+            <button
+                id="open-survey"
+                class="back-button"
+                title="Заповни анкету в цій категорії, щоб показати, що Творчість тобі ближче"
+            >
+                Заповнити анкету
+            </button>
+            <p class="survey-hint">
+                *Заповни анкету в цій категорії, щоб показати, що Творчість тобі
+                ближче
+            </p>
+        </div>
+
+        <div id="survey-modal" class="modal-overlay">
+            <div class="modal-content">
+                <span id="close-survey" class="close-btn">&times;</span>
+                <h2>Анкета</h2>
+                <form action="submit.php" method="POST" id="survey-form">
+                    <input type="hidden" name="category" value="Творчість" />
+
+                    <label>
+                        Ім’я:<br />
+                        <input
+                            type="text"
+                            name="name"
+                            required
+                            minlength="2"
+                            placeholder="Мінімум 2 символи"
+                        />
+                    </label>
+
+                    <label>
+                        Вік:<br />
+                        <input
+                            type="number"
+                            name="age"
+                            required
+                            min="1"
+                            max="99"
+                            placeholder="1–99"
+                        />
+                    </label>
+
+                    <label>
+                        E‑mail:<br />
+                        <input
+                            type="email"
+                            name="email"
+                            required
+                            placeholder="example@domain.com"
+                        />
+                    </label>
+
+                    <button type="submit">Надіслати</button>
+                </form>
+            </div>
+        </div>
+
+        <script src="scripts.js"></script>
+    </body>
+</html>
